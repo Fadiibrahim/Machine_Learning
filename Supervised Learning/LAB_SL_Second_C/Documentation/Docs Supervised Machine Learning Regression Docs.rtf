@@ -1,0 +1,224 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}{\f1\fnil Calibri;}{\f2\fnil\fcharset161 Calibri;}{\f3\fnil\fcharset2 Symbol;}}
+{\*\generator Riched20 10.0.22000}\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\qc\f0\fs36\lang9 Supervised Machine Learning: Regression\par
+\b Week 1\b0\par
+\b Introduction to Supervised Machine Learning and Linear Regression\b0\par
+
+\pard\sa200\sl276\slmult1 This module introduces a brief overview of supervised machine learning and its main applications: classification and regression. After introducing the concept of regression, you will learn its best practices, as well as how to measure error and select the regression model that best suits your data.\par
+\b\fs44 Learning Objectives\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\b0\fs36 Identify the main types of Machine Learning\par
+{\pntext\f3\'B7\tab}Enumerate common day-to-day examples of Machine Learning applications\par
+{\pntext\f3\'B7\tab}Differentiate interpretation and prediction as the two main objectives of Machine Learning\par
+{\pntext\f3\'B7\tab}Identify statistical tests to assess the normality of outcome variables.\par
+{\pntext\f3\'B7\tab}Identify best practices for Linear Regression, including how to measure error.\par
+{\pntext\f3\'B7\tab}Become familiarized with the syntax to train a linear regression model and score a test set.\par
+
+\pard\sa200\sl276\slmult1\par
+\b\fs52 Summary/Review\par
+\fs36 Introduction to Supervised Machine Learning  \par
+The types of supervised Machine Learning are:\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\b0 Regression, in which the target variable is continuous\par
+{\pntext\f3\'B7\tab}Classification, in which the target variable is categorical\par
+
+\pard\sa200\sl276\slmult1\b\par
+To build a classification model you need:\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\b0 Features that can be quantified\par
+{\pntext\f3\'B7\tab}A labeled target or outcome variable\par
+{\pntext\f3\'B7\tab}Method to measure similarity \par
+
+\pard\sa200\sl276\slmult1\b\par
+Linear Regression  \par
+\b0 A linear regression models the relationship between a continuous variable and one or more scaled variables.It is usually represented as a dependent function equal to the sum of a coefficient plus scaling factors times the independent variables. \b\par
+\par
+\b0 Residuals are defined as the difference between an actual value and a predicted value. \b\par
+\par
+A modeling best practice for linear regression is:\par
+\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\b0 Use cost function to fit the linear regression model\par
+{\pntext\f3\'B7\tab}Develop multiple models\par
+{\pntext\f3\'B7\tab}Compare the results and choose the one that fits your data and whether you are using your model for prediction or interpretation. \par
+
+\pard\sa200\sl276\slmult1\b\par
+Three common measures of error for linear regressions are:\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\b0 Sum of squared Error (SSE)\par
+{\pntext\f3\'B7\tab}Total Sum of Squares (TSS)\par
+{\pntext\f3\'B7\tab}Coefficient of Determination (R2)\par
+
+\pard\sa200\sl276\slmult1\b\par
+Linear Regression Syntax  \par
+The most simple syntax to train a linear regression using scikit learn is:\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\b0 from sklearn.linear_model import LinearRegression\par
+{\pntext\f3\'B7\tab}LR = LinearRegression()\par
+{\pntext\f3\'B7\tab}LR = LR.fit(X_train, y_train) \par
+{\pntext\f3\'B7\tab}To score a data frame X_test you would use this syntax:\par
+{\pntext\f3\'B7\tab}y_predict = LR.predict(X_test)  \par
+
+\pard\sa200\sl276\slmult1\par
+\b\fs52 Week 2\par
+\fs40 Data Splits and Polynomial Regression \par
+\b0\fs36 There are a few best practices to avoid overfitting of your regression models. One of these best practices is splitting your data into training and test sets. Another alternative is to use cross validation. And a third alternative is to introduce polynomial features. This module walks you through the theoretical framework and a few hands-on examples of these best practices.\par
+\b\fs44 Learning Objectives\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\b0\fs36 Realize the importance of having a test set to avoid overfitting\par
+{\pntext\f3\'B7\tab}Practice using the train_split function to split your data into training and testing sets\par
+{\pntext\f3\'B7\tab}Recognize the trade off between model complexity and prediction error\par
+{\pntext\f3\'B7\tab}Assess whether introducing polynomial features improves the error metrics of your linear regression\par
+
+\pard\sa200\sl276\slmult1\par
+\b\fs48 Summary/Review\par
+\b0\fs36 Training and Test Splits  \par
+Splitting your data into a training and a test set can help you choose a model that has better chances at generalizing and is not overfitted.\par
+\par
+The training data is used to fit the model, while the test data is used to measure error and performance. \par
+\par
+Training error tends to decrease with a more complex model. \par
+\par
+\b\fs40 Polynomial Regression  \b0\fs36\par
+Polynomial terms help you capture nonlinear effects of your features. \par
+Other algorithms that help you extend your linear models are:\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 Logistic Regression\par
+{\pntext\f3\'B7\tab}K-Nearest Neighbors\par
+{\pntext\f3\'B7\tab}Decision Trees\par
+{\pntext\f3\'B7\tab}Support Vector Machines\par
+{\pntext\f3\'B7\tab}Random Forests\par
+{\pntext\f3\'B7\tab}Ensemble Methods\par
+{\pntext\f3\'B7\tab}Deep Learning Approaches\par
+
+\pard\sa200\sl276\slmult1\par
+\b\fs52 Week 3 Cross Validation \par
+\b0\fs36 There is a trade-off between the size of your training set and your testing set. If you use most of your data for training, you will have fewer samples to validate your model. Conversely, if you use more samples for testing, you will have fewer samples to train your model. Cross Validation will allow you to reuse your data to use more samples for training and testing.\par
+\b\fs48 Learning Objectives\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\b0\fs36 Identify common cross validation approaches\par
+{\pntext\f3\'B7\tab}Recognize the trade off between model complexity, prediction error and precision error with less data\par
+
+\pard\sa200\sl276\slmult1\par
+\b\fs52 Summary/Review\par
+Cross Validation\par
+\b0\fs36\par
+The three most common cross validation approaches are:\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li1080\sa200\sl276\slmult1 k-fold cross validation\par
+{\pntext\f3\'B7\tab}leave one out cross-validation\par
+{\pntext\f3\'B7\tab}stratified cross-validation\par
+
+\pard\sa200\sl276\slmult1\par
+Cross-validation method involves dividing the dataset into 3 parts:\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 training set - is a portion of the data used for training the model\par
+{\pntext\f3\'B7\tab}validation set - is a portion of the data used to optimize the hyper-parameters of the model\par
+{\pntext\f3\'B7\tab}test set - is a portion of the data used to evaluate the model \par
+
+\pard\sa200\sl276\slmult1\par
+\par
+\b\fs44 Cross Validation Syntax\par
+\b0\fs36\par
+`Scikit Learn` library contains many methods that can perform the splitting of the data into training, testing and validation sets. The most popular methods that we covered in this module are:\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 *   train_test_split - creates a single split into train and test sets\par
+{\pntext\f3\'B7\tab}*   K-fold - creates number of k-fold splits, allowing cross validation\par
+{\pntext\f3\'B7\tab}*   cross_val_score - evaluates model's score through cross validation\par
+{\pntext\f3\'B7\tab}*   cross_val_predict \f1\endash  produces the out-of-bag prediction for each row\par
+{\pntext\f3\'B7\tab}*   GridSearchCV \endash  scans over parameters to select the best hyperparameter set with the best   out-of-sample score\f0\par
+
+\pard\sa200\sl276\slmult1\par
+\par
+\b\fs48\lang4105 Week 4 Bias Variance Trade-off and Regularization: Rigide, LASSO, and Elastic \par
+\fs36\par
+\b0 This module walks you through the theory and a few hands-on examples of regularization regressions including ridge, LASSO, and elastic net. You will realize the main pros and cons of these techniques, as well as their differences and similarities.\par
+\b Learning Objectives\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\b0 Identify the bias-variance trade off and the sources of error.\par
+{\pntext\f3\'B7\tab}Recognize regularization as a tool to avoid overfitting of linear models.\par
+{\pntext\f3\'B7\tab}Recognize common approaches to regularization, including Ridge, Lasso and Elastic Net regressions.\fs24\lang9\par
+
+\pard\sa200\sl276\slmult1\par
+\b\fs48\lang4105 Summary/Review\par
+\b0\fs36 Bias-variance tradeoff decomposes the model's Mean Square Error into two parts: Bias and Variance.\par
+\par
+\b\fs44 Bias\b0\fs36 - is a measure of how near the model is to the actual function we are trying to model. If your model has a high bias, the model is underfitting; this means you will do poorly on the training and test data, but the relative results will be similar. \par
+\par
+Ways to improve bias include making the model more complex, adding higher order polynomials, obtaining more features or finding more data.\par
+\par
+\par
+\b\fs44 Variance \b0\fs36 - is the average squared difference of each model you train relative to the average prediction of each model. If your model has high variance, the model will usually overfit the data; this means you will do well on the training data but not on the testing data. \par
+\par
+\par
+You can improve variance by making the model less complex, i.e., lowering the order of the polynomial, obtaining more data  or using Reguliztion. There are 3 regulazation techniques discussed in this Module: Ridge, LASSO, and Elastic Net.\par
+\par
+\b\fs44 Ridge (L2 Regularization)\par
+\b0\fs36\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 penalizes the size  magnitude of the regression coefficients by adding a squad term \par
+{\pntext\f3\'B7\tab}enforces the coefficients to be lower, but not 0\par
+{\pntext\f3\'B7\tab}minimizes irrelevant features and does not remove them  \par
+{\pntext\f3\'B7\tab}faster to train \par
+
+\pard\sa200\sl276\slmult1\par
+\par
+\b\fs40 LASSO (L1 Regularization)\par
+\b0\fs36\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 penalizes the  absolute value of the coefficients\par
+{\pntext\f3\'B7\tab}sets irrelevant features to 0\par
+{\pntext\f3\'B7\tab}finds features you don't need \par
+
+\pard\sa200\sl276\slmult1\par
+\b\fs40 Elastic Net (L1+L2 Regularization)\par
+\b0\fs36\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 penalizes the size  magnitude of the regression and  absolute value of the coefficients\par
+{\pntext\f3\'B7\tab}sets irrelevant features to 0 and enforces the coefficients to be lower\par
+
+\pard\sa200\sl276\slmult1\par
+\b\fs48\lang9 Week 5 Regularization details \par
+
+\pard\li720\sa200\sl276\slmult1\b0\fs40 In this section, you will understand the relationship between the loss function and the different regularization types.\par
+
+\pard\sa200\sl276\slmult1\b Learning Objectives\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li1440\sa200\sl276\slmult1\b0 Assess whether introducing polynomial features improves the error metrics of your linear regression\par
+
+\pard\sa200\sl276\slmult1\par
+\b\fs56 Summary/Review\par
+\fs40 Regularization Techniques\par
+\b0 Three sources of error for your model are: bias, variance, and, irreducible error.\par
+\par
+Regularization is a way to achieve building simple models with relatively low error. It helps you avoid overfitting by penalizing high-valued coefficients. It reduces parameters and shrinks the model.\par
+\par
+Regularization adds an adjustable regularization strength parameter directly into the cost function.\par
+\par
+Regularization performs feature selection by shrinking the contribution of features, which can prevent overfitting.\par
+\par
+\b In Ridge Regression\b0 , the complexity penalty \f2\lang1032\'eb is applied proportionally to squared coefficient values.\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\f1\endash   The penalty term has the effect of \ldblquote shrinking\rdblquote  coefficients toward 0.\par
+{\pntext\f3\'B7\tab}\endash   This imposes bias on the model, but also reduces variance.\par
+{\pntext\f3\'B7\tab}\endash   We can select the best regularization strength lambda via cross-validation.\par
+{\pntext\f3\'B7\tab}\endash   It\rquote s a best practice to scale features (i.e. using StandardScaler) so penalties aren\rquote t impacted by variable scale.\par
+
+\pard\sa200\sl276\slmult1\par
+\b In LASSO \b0 regression: the complexity penalty \f2\'eb (lambda) is proportional to the absolute value of coefficients. LASSO stands for : Least Absolute Shrinkage and Selection Operator.\par
+\par
+
+\pard{\pntext\f3\'B7\tab}{\*\pn\pnlvlblt\pnf3\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\f1\endash   Similar effect to Ridge in terms of complexity tradeoff: increasing lambda raises bias but lowers variance.\par
+{\pntext\f3\'B7\tab}\endash   LASSO is more likely than Ridge to perform feature selection, in that for a fixed \f2\'eb, LASSO is more likely to result in coefficients being set to zero.\par
+
+\pard\sa200\sl276\slmult1\par
+\b Elastic Net \b0 combines penalties from both Ridge and LASSO regression. It requires tuning of an additional parameter that determines emphasis  of L1 vs. L2 regularization penalties.\par
+\par
+LASSO\rquote s feature selection property yields an interpretability advantage, but may underperform if the target truly depends on many of the features.\par
+\par
+Elastic Net, an alternative hybrid approach, introduces a new parameter \'e1 (alpha) that determines a weighted average of L1 and L2 penalties.\par
+\par
+Regularization techniques have an analytical, a geometric, and a probabilistic interpretation.  \f0\lang9\par
+\fs24\par
+}
+ 
